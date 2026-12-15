@@ -1,3 +1,12 @@
-GitSink.bat
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+.levelupdiag/
+*.local.json
+GitSink.bat
 /SmartSnap.pyw
 ZmartZnap.pyw

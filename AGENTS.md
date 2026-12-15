@@ -14,3 +14,9 @@
 - Ne lancer ni effet distant, ni déploiement, ni publication, ni migration, ni promotion de preuves sans approbation explicite.
 - Les rapports RepoSurveyor sont des **profils d'ingénierie**, pas des certificats de maturité. Ne pas les inventer.
 - Le Framework Kristal v11 reste facultatif et non bloquant, sauf contrat adopté explicitement par ce propriétaire.
+
+## État d'implémentation 0.1.0
+Lire également `docs/IMPLEMENTATION_STATUS.md`. Le candidat Web local ne
+modifie pas l'autorité des contrats historiques. Les traductions et les
+exports de test ne sont pas des publications ni des preuves institutionnelles.
+Exécuter `npm test` pour les contrats du moteur avant toute modification.

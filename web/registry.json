@@ -1,0 +1,199 @@
+{
+  "fields": [
+    {
+      "field_id": "measurement_name",
+      "type": "text",
+      "label_key": "field.measurement_name.label",
+      "description": "Measurement",
+      "sensitivity": "normal",
+      "owner": "science",
+      "status": "draft",
+      "version": 1,
+      "required_by_default": true,
+      "max_length": 120
+    },
+    {
+      "field_id": "measurement_value",
+      "type": "number",
+      "label_key": "field.measurement_value.label",
+      "description": "Value",
+      "sensitivity": "normal",
+      "owner": "science",
+      "status": "draft",
+      "version": 1,
+      "required_by_default": true
+    },
+    {
+      "field_id": "measurement_unit",
+      "type": "select",
+      "label_key": "field.measurement_unit.label",
+      "description": "Unit",
+      "sensitivity": "normal",
+      "owner": "science",
+      "status": "draft",
+      "version": 1,
+      "required_by_default": true,
+      "options": [
+        {
+          "key": "unit.celsius"
+        },
+        {
+          "key": "unit.kelvin"
+        },
+        {
+          "key": "unit.pascal"
+        }
+      ]
+    },
+    {
+      "field_id": "standard_uncertainty",
+      "type": "number",
+      "label_key": "field.standard_uncertainty.label",
+      "description": "Standard uncertainty",
+      "sensitivity": "normal",
+      "owner": "science",
+      "status": "draft",
+      "version": 1,
+      "required_by_default": true,
+      "min_value": 0
+    },
+    {
+      "field_id": "method_note",
+      "type": "textarea",
+      "label_key": "field.method_note.label",
+      "description": "Method and observations",
+      "sensitivity": "normal",
+      "owner": "science",
+      "status": "draft",
+      "version": 1,
+      "required_by_default": true,
+      "max_length": 2000
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "science.measurement",
+      "title_key": "block.science.measurement.title",
+      "fields": [
+        {
+          "field_id": "measurement_name"
+        },
+        {
+          "field_id": "measurement_value"
+        },
+        {
+          "field_id": "measurement_unit"
+        },
+        {
+          "field_id": "standard_uncertainty"
+        }
+      ],
+      "status": "draft",
+      "version": "1.0"
+    },
+    {
+      "block_id": "science.method",
+      "title_key": "block.science.method.title",
+      "fields": [
+        {
+          "field_id": "method_note",
+          "required": false
+        }
+      ],
+      "status": "draft",
+      "version": "1.0"
+    }
+  ],
+  "translations": [
+    {
+      "key": "field.measurement_name.label",
+      "fr": "Grandeur mesurée",
+      "en": "Measurement",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "field.measurement_value.label",
+      "fr": "Valeur",
+      "en": "Value",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "field.measurement_unit.label",
+      "fr": "Unité",
+      "en": "Unit",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "field.standard_uncertainty.label",
+      "fr": "Incertitude standard",
+      "en": "Standard uncertainty",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "field.method_note.label",
+      "fr": "Méthode et observations",
+      "en": "Method and observations",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "unit.celsius",
+      "fr": "°C",
+      "en": "°C",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "unit.kelvin",
+      "fr": "K",
+      "en": "K",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "unit.pascal",
+      "fr": "Pa",
+      "en": "Pa",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "block.science.measurement.title",
+      "fr": "Mesure expérimentale",
+      "en": "Experimental measurement",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "block.science.method.title",
+      "fr": "Méthode",
+      "en": "Method",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    }
+  ]
+}

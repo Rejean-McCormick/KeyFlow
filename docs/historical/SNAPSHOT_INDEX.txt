@@ -1,0 +1,24 @@
+ZmartZnap snapshot file index
+Source root: C:\mycode\UCKK\KeyFlow(formulaires)
+Files included: 18
+
+.gitignore
+AGENTS.md
+docs/00-overview/00-documentation-variables.md
+docs/00-overview/01-product-vision.md
+docs/01-architecture/00-architecture-overview.md
+docs/02-domain/02-form-blueprints.md
+docs/02-domain/03-block-library.md
+docs/02-domain/04-field-dictionary.md
+docs/02-domain/05-lexicon.md
+docs/05-ai-integration/01-form-blueprint-concept.md
+docs/10-adr/0006-use-form-blueprints-instead-of-scripts.md
+docs/ai/AI_CONTEXT.md
+docs/ai/INDEX.md
+docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md
+docs/MULTILINGUE_ARCHITECTURE.md
+Launch_MULTiSmartDump.lnk
+LICENSE.md
+README.md
+
+Index file: SNAPSHOT_INDEX.txt

@@ -1,0 +1,62 @@
+{
+  "blueprint_version": "1.0",
+  "blueprint_type": "form",
+  "form": {
+    "id": "SCI-001",
+    "domain": "science",
+    "title_key": "form.SCI-001.title",
+    "description_key": "form.SCI-001.description",
+    "status": "draft"
+  },
+  "languages": {
+    "source": "fr",
+    "targets": [
+      "en"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "science.measurement",
+      "reuse_existing": true
+    },
+    {
+      "id": "science.method",
+      "reuse_existing": true
+    }
+  ],
+  "workflow": {
+    "id": "WF-SCI-001",
+    "initial_status": "draft",
+    "statuses": [
+      "draft",
+      "submitted",
+      "in_review",
+      "approved"
+    ]
+  },
+  "publishing": {
+    "targets": [
+      "web_form"
+    ]
+  },
+  "translations": [
+    {
+      "key": "form.SCI-001.title",
+      "fr": "Fiche de mesure",
+      "en": "Measurement record",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    },
+    {
+      "key": "form.SCI-001.description",
+      "fr": "Documenter une mesure et son incertitude.",
+      "en": "Record a measurement and its uncertainty.",
+      "status": {
+        "fr": "draft",
+        "en": "draft"
+      }
+    }
+  ]
+}
